@@ -1,0 +1,20 @@
+html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+body { display: flex; align-items: center; justify-content: center; }
+canvas { display: block; }
+.hud {
+  position: fixed; left: 16px; bottom: 14px; display: flex; gap: 14px; align-items: baseline;
+  font: 11px "SF Mono", Menlo, Consolas, monospace; color: #6d6d6d; letter-spacing: .02em;
+  opacity: 0; transition: opacity .6s; pointer-events: none;
+}
+.hud.on { opacity: 1; pointer-events: auto; }
+.hud a { color: #9a9a9a; text-decoration: none; }
+.hud a:hover { color: #fff; }
+.hud .name { color: #cfcfcf; }
+.hud .msg { color: #e6c36a; }
+.mode {
+  position: fixed; right: 18px; bottom: 14px; padding: 6px 12px; cursor: pointer;
+  font: 12px "SF Mono", Menlo, Consolas, monospace; letter-spacing: .04em;
+  color: #cfd6ff; background: rgba(20, 24, 40, .55); border: 1px solid #2c3352; border-radius: 6px;
+  transition: background .2s, border-color .2s;
+}
+.mode:hover { background: rgba(40, 48, 80, .7); border-color: #4a5482; }
